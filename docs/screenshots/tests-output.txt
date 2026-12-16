@@ -1,0 +1,20 @@
+PASS constructor stores valid values
+PASS eat increases energy
+PASS metabolism rounds up
+PASS valid name setter
+PASS division creates daughter
+PASS zero energy is valid initially
+PASS minimum size metabolism
+PASS eat caps energy at 100
+PASS maximum constructor values accepted
+PASS dish capacity boundary
+PASS invalid constructor values replaced
+PASS invalid name rejected
+PASS invalid size and NaN rejected
+PASS non-positive food rejected
+PASS invalid capacity defaults to ten
+PASS null and out-of-range dish access safe
+PASS tick kills exhausted microbe
+PASS removeDead compacts array
+
+Passed: 18 | Failed: 0

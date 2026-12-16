@@ -1,0 +1,85 @@
+Invalid input -> microbe        E.coli     gen 1 | energy 50 | size 1.0 | alive
+
+Initial population:
+--- Dish A | tick 0 | 6 alive / 6 in dish (capacity 20) ---
+  Youssouf       E.coli     gen 1 | energy 55 | size 1.0 | alive
+  Tiny           E.coli     gen 1 | energy 100 | size 0.5 | alive
+  Large          Bacillus   gen 1 | energy 25 | size 10.0 | alive
+  Mira           Bacillus   gen 1 | energy 65 | size 1.5 | alive
+  Nora           E.coli     gen 1 | energy 45 | size 2.0 | alive
+  Sam            Bacillus   gen 1 | energy 35 | size 3.0 | alive
+
+Tick 1 result: 1 daughter(s) added, 1 dead microbe(s) removed.
+--- Dish A | tick 1 | 6 alive / 6 in dish (capacity 20) ---
+  Youssouf       E.coli     gen 1 | energy 52 | size 1.0 | alive
+  Tiny           E.coli     gen 1 | energy 49 | size 0.5 | alive
+  Mira           Bacillus   gen 1 | energy 60 | size 1.5 | alive
+  Nora           E.coli     gen 1 | energy 39 | size 2.0 | alive
+  Sam            Bacillus   gen 1 | energy 26 | size 3.0 | alive
+  Tiny-g2        E.coli     gen 2 | energy 49 | size 0.5 | alive
+
+Tick 2 result: 0 daughter(s) added, 0 dead microbe(s) removed.
+--- Dish A | tick 2 | 6 alive / 6 in dish (capacity 20) ---
+  Youssouf       E.coli     gen 1 | energy 49 | size 1.0 | alive
+  Tiny           E.coli     gen 1 | energy 47 | size 0.5 | alive
+  Mira           Bacillus   gen 1 | energy 55 | size 1.5 | alive
+  Nora           E.coli     gen 1 | energy 33 | size 2.0 | alive
+  Sam            Bacillus   gen 1 | energy 17 | size 3.0 | alive
+  Tiny-g2        E.coli     gen 2 | energy 47 | size 0.5 | alive
+
+Tick 3 result: 0 daughter(s) added, 0 dead microbe(s) removed.
+--- Dish A | tick 3 | 6 alive / 6 in dish (capacity 20) ---
+  Youssouf       E.coli     gen 1 | energy 58 | size 1.0 | alive
+  Tiny           E.coli     gen 1 | energy 57 | size 0.5 | alive
+  Mira           Bacillus   gen 1 | energy 62 | size 1.5 | alive
+  Nora           E.coli     gen 1 | energy 39 | size 2.0 | alive
+  Sam            Bacillus   gen 1 | energy 20 | size 3.0 | alive
+  Tiny-g2        E.coli     gen 2 | energy 57 | size 0.5 | alive
+
+Tick 4 result: 0 daughter(s) added, 0 dead microbe(s) removed.
+--- Dish A | tick 4 | 6 alive / 6 in dish (capacity 20) ---
+  Youssouf       E.coli     gen 1 | energy 55 | size 1.0 | alive
+  Tiny           E.coli     gen 1 | energy 55 | size 0.5 | alive
+  Mira           Bacillus   gen 1 | energy 57 | size 1.5 | alive
+  Nora           E.coli     gen 1 | energy 33 | size 2.0 | alive
+  Sam            Bacillus   gen 1 | energy 11 | size 3.0 | alive
+  Tiny-g2        E.coli     gen 2 | energy 55 | size 0.5 | alive
+
+Tick 5 result: 0 daughter(s) added, 0 dead microbe(s) removed.
+--- Dish A | tick 5 | 6 alive / 6 in dish (capacity 20) ---
+  Youssouf       E.coli     gen 1 | energy 64 | size 1.0 | alive
+  Tiny           E.coli     gen 1 | energy 65 | size 0.5 | alive
+  Mira           Bacillus   gen 1 | energy 64 | size 1.5 | alive
+  Nora           E.coli     gen 1 | energy 39 | size 2.0 | alive
+  Sam            Bacillus   gen 1 | energy 14 | size 3.0 | alive
+  Tiny-g2        E.coli     gen 2 | energy 65 | size 0.5 | alive
+
+Tick 6 result: 0 daughter(s) added, 0 dead microbe(s) removed.
+--- Dish A | tick 6 | 6 alive / 6 in dish (capacity 20) ---
+  Youssouf       E.coli     gen 1 | energy 61 | size 1.0 | alive
+  Tiny           E.coli     gen 1 | energy 63 | size 0.5 | alive
+  Mira           Bacillus   gen 1 | energy 59 | size 1.5 | alive
+  Nora           E.coli     gen 1 | energy 33 | size 2.0 | alive
+  Sam            Bacillus   gen 1 | energy 5 | size 3.0 | alive
+  Tiny-g2        E.coli     gen 2 | energy 63 | size 0.5 | alive
+
+Tick 7 result: 0 daughter(s) added, 1 dead microbe(s) removed.
+--- Dish A | tick 7 | 5 alive / 5 in dish (capacity 20) ---
+  Youssouf       E.coli     gen 1 | energy 58 | size 1.0 | alive
+  Tiny           E.coli     gen 1 | energy 61 | size 0.5 | alive
+  Mira           Bacillus   gen 1 | energy 54 | size 1.5 | alive
+  Nora           E.coli     gen 1 | energy 27 | size 2.0 | alive
+  Tiny-g2        E.coli     gen 2 | energy 61 | size 0.5 | alive
+
+Tick 8 result: 0 daughter(s) added, 0 dead microbe(s) removed.
+--- Dish A | tick 8 | 5 alive / 5 in dish (capacity 20) ---
+  Youssouf       E.coli     gen 1 | energy 55 | size 1.0 | alive
+  Tiny           E.coli     gen 1 | energy 59 | size 0.5 | alive
+  Mira           Bacillus   gen 1 | energy 49 | size 1.5 | alive
+  Nora           E.coli     gen 1 | energy 21 | size 2.0 | alive
+  Tiny-g2        E.coli     gen 2 | energy 59 | size 0.5 | alive
+
+Final summary:
+Dish A: 5/20 microbes, 5 alive, avg energy 48.6
+Strongest: Tiny           E.coli     gen 1 | energy 59 | size 0.5 | alive
+Average energy: 48.6
