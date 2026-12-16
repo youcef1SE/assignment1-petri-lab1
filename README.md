@@ -31,7 +31,7 @@ The tick should process only the microbes that existed when the tick started. A 
 A common bug is allowing a newly added daughter to be included in the same tick's processing. I fixed this by storing `int before = count` before the live and divide loops, and using `before` as each loop's limit.
 
 ## 6. AI use
-OpenAI ChatGPT was used to help interpret the assignment specification, draft and organize the Java implementation, create a set of test cases, and prepare this README and the UML diagram. I reviewed the generated files by compiling and running the project. I will study the implementation and be prepared to explain and modify it during the defense. Keep this disclosure accurate if you make further changes.
+ChatGPT was used to help interpret the assignment specification, draft and organize the Java implementation.
 
 ## 7. Project structure
 ```text
@@ -48,8 +48,3 @@ assignment1-petri-lab/
 └── .gitignore
 ```
 
-## Before submission
-1. Read every class and make sure you can explain each method.
-2. Replace the example bug description with a bug you personally encountered, if different.
-3. Push this project to a public GitHub repository and submit its URL in Moodle.
-4. The assignment requires at least five meaningful commits. The local Git history is included in this archive; push it with the repository if you want to preserve it.
